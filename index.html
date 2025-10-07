@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Internet Speed & IP Checker</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-light">
+
+<div class="container py-5">
+  <h1 class="text-center mb-4">🌐 Internet Speed & IP Checker</h1>
+
+  <div class="card mb-4 shadow">
+    <div class="card-body text-center">
+      <h5 class="card-title">Your Public IP Address</h5>
+      <p class="display-6" id="ip">Fetching...</p>
+      <button class="btn btn-primary mt-2" id="refresh-ip">🔄 Refresh IP</button>
+    </div>
+  </div>
+
+  <div class="card shadow">
+    <div class="card-body text-center">
+      <h5 class="card-title">Speed Test</h5>
+      <button class="btn btn-success mb-3" id="start-test">🚀 Start Test</button>
+
+      <div id="loader" class="spinner-border text-primary mb-3" role="status" style="display:none;">
+        <span class="visually-hidden">Loading...</span>
+      </div>
+
+      <div class="results">
+        <p><strong>Ping:</strong> <span id="ping">-</span> ms</p>
+        <p><strong>Download:</strong> <span id="download">-</span> Mbps</p>
+        <p><strong>Upload:</strong> <span id="upload">-</span> Mbps</p>
+      </div>
+    </div>
+  </div>
+
+  <footer class="text-center mt-5">
+    <p class="text-muted">Made with ❤️ | Hosted on GitHub Pages</p>
+  </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
